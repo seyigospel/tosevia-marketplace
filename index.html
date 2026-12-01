@@ -11858,5 +11858,118 @@ body .tobay-hero-search, body .tobay-hero-search * {
 @media(max-width:640px){.hero::before{background-size:min(88vw,420px) auto;background-position:center 42%;opacity:.11}}
 </style>
 
+
+<style id="tobay-homepage-refinement-v1">
+/* TOBAY homepage refinement: clearer hierarchy, spacing and shopping discovery.
+   This layer changes presentation only; existing IDs, forms and JavaScript remain intact. */
+:root{
+  --tobay-deep:#102b55;
+  --tobay-blue:#194f86;
+  --tobay-gold:#e99a35;
+  --tobay-paper:#f6f8fc;
+}
+body{font-size:15px;line-height:1.65}
+.tobay-market-topline{
+  padding:9px 16px!important;
+  background:#102b55!important;color:#fff!important;
+  font-size:11px!important;font-weight:800!important;letter-spacing:1.15px!important;
+  text-align:center
+}
+header{box-shadow:0 5px 20px rgba(16,43,85,.055)}
+.header-inner{min-height:84px!important;gap:22px!important}
+.tobay-brand-image{max-width:190px;height:auto;object-fit:contain}
+.tobay-konga-header-tools{display:flex;align-items:center;gap:16px;min-width:0}
+.tobay-header-search{
+  display:flex;align-items:center;min-width:260px;max-width:390px;
+  padding:4px 5px 4px 14px;border:1px solid #dce5f0;border-radius:12px;
+  background:#f8fafd;transition:border-color .2s,box-shadow .2s
+}
+.tobay-header-search:focus-within{border-color:#6c9bc9;box-shadow:0 0 0 3px #194f8614;background:#fff}
+.tobay-header-search input{width:100%;min-width:0;height:39px;border:0!important;background:transparent!important;outline:0;font-size:13px}
+.tobay-header-search button{width:40px;height:38px;border:0;border-radius:9px;background:#102b55;color:#fff;font-size:21px}
+.tobay-header-shortcuts{display:flex;align-items:center;gap:13px;white-space:nowrap}
+.tobay-header-shortcuts a{font-size:12px;font-weight:800;color:#294663}
+.tobay-header-shortcuts a:last-child{padding:9px 13px;border-radius:9px;background:#fff4e6;color:#a85b12}
+header .nav{gap:21px!important;font-size:13px!important}
+.tobay-quick-nav{
+  display:flex;align-items:center;justify-content:center;gap:19px;
+  padding:11px max(4%,calc((100% - 1160px)/2));
+  overflow-x:auto;white-space:nowrap;background:#f7f9fc;
+  border-bottom:1px solid #e7edf5;scrollbar-width:thin
+}
+.tobay-quick-nav a{font-size:12px;font-weight:700;color:#52657d}
+.tobay-quick-nav a:hover{color:#c77922}
+.tobay-quick-nav .tobay-all-categories{color:#102b55;font-weight:900}
+.tobay-home-hero{padding:76px 0 82px!important}
+.tobay-hero-layout{gap:clamp(30px,5vw,70px)!important}
+.tobay-hero-copy h1{font-size:clamp(42px,5.5vw,66px)!important;line-height:1.12!important;letter-spacing:-1.8px!important}
+.tobay-hero-copy>p:not(.hero-note){font-size:17px!important;line-height:1.8!important;max-width:590px}
+.tobay-hero-search{min-height:62px!important;border-radius:13px!important;padding:8px!important}
+.tobay-hero-search input{font-size:14px!important}
+.tobay-hero-search .btn{min-height:46px;border-radius:10px}
+.tobay-hero-actions .btn{min-height:47px;padding:12px 20px;border-radius:10px}
+.tobay-assurance-row{padding:17px 4%;gap:22px}
+.tobay-assurance-item{font-size:12px}
+.tobay-benefit-strip .stats-grid{padding:24px 0}
+.tobay-benefit-strip .stat strong{font-size:14px}
+.tobay-benefit-strip .stat span{font-size:12px}
+.categories-section,.discover-section,.tobay-home-additions{scroll-margin-top:145px}
+.categories-section .category{min-height:174px!important;padding:23px!important}
+.categories-section .category h3{font-size:15px!important}
+.categories-section .category p{font-size:12px!important}
+.discover-banner{padding:42px 50px!important;border-radius:22px!important}
+.discover-banner p{font-size:15px!important}
+.discover-heading h2,.section-head h2{font-size:clamp(26px,3vw,33px)!important}
+.marketplace-panel{padding:22px!important;border-radius:17px!important}
+.marketplace-search-wrap input,.marketplace-category-wrap select{font-size:14px!important}
+.marketplace-filter-row .tab{font-size:12px!important;padding:10px 17px!important}
+.listing-grid{gap:22px!important}
+.listing{border-radius:16px!important}
+.listing-art{height:205px!important}
+.listing-body{padding:20px!important}
+.listing h3{font-size:17px!important}
+.listing-body>p{font-size:12px!important}
+.tobay-home-additions{padding-top:58px!important;padding-bottom:58px!important}
+.tobay-showcase-grid{gap:20px}
+footer{padding-top:52px!important}
+footer .footer-links a{font-size:13px!important}
+footer .copyright{font-size:12px!important}
+:focus-visible{outline:3px solid #e99a35!important;outline-offset:3px}
+@media(max-width:980px){
+  .header-inner{align-items:flex-start!important}
+  .tobay-konga-header-tools{margin-left:auto;flex-wrap:wrap;justify-content:flex-end}
+  .tobay-header-search{min-width:min(300px,45vw)}
+  header .nav{width:100%;justify-content:center}
+}
+@media(max-width:700px){
+  .header-inner{align-items:center!important}
+  .tobay-konga-header-tools{width:100%;margin:0;justify-content:space-between}
+  .tobay-header-search{flex:1;min-width:0;max-width:none}
+  .tobay-header-shortcuts{gap:8px}
+  .tobay-header-shortcuts a{font-size:11px}
+  header .nav{justify-content:flex-start!important;overflow-x:auto;flex-wrap:nowrap!important;padding-bottom:5px}
+  .tobay-quick-nav{justify-content:flex-start;gap:16px}
+  .tobay-home-hero{padding:52px 0 58px!important}
+  .tobay-hero-copy h1{font-size:clamp(36px,9vw,48px)!important}
+  .tobay-hero-copy>p:not(.hero-note){font-size:15px!important}
+  .discover-banner{padding:28px 23px!important}
+  .categories-section .category{min-height:155px!important;padding:17px!important}
+  .categories-section .category h3{font-size:13px!important}
+}
+@media(max-width:480px){
+  .tobay-brand-image{max-width:155px}
+  .tobay-header-shortcuts a{font-size:10px}
+  .tobay-header-shortcuts a:last-child{padding:8px}
+  .tobay-hero-search{flex-direction:column!important;align-items:stretch!important}
+  .tobay-hero-search input{min-height:43px}
+  .tobay-hero-search button{width:100%}
+  .tobay-assurance-row{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px}
+  .tobay-assurance-item{font-size:11px}
+}
+@media(prefers-reduced-motion:reduce){
+  *,*::before,*::after{scroll-behavior:auto!important;transition:none!important}
+}
+</style>
+
 </body>
 </html>
